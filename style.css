@@ -1,0 +1,214 @@
+/* Estilos pagina Home */
+
+#corpo {
+	  	 background-color: #F8F8FF;
+	  	 margin: auto;
+	  	 height: auto;
+	  	 color: red;
+	  	 width: 70%;
+	  	 border-style: groove;
+	  	 border-radius: 10px;
+	  	 padding: 20px;
+	  	 font-family: "Montserrat", sans-serif;
+			 font-optical-sizing: auto;
+			 font-weight: <weight>;
+			 font-style: normal;
+	   }
+
+#title {
+
+	   width: 100%;
+		 text-align: center;
+		 font-size: 26px;
+		 background:#ffffff;
+		 border-color: #A52A2A;
+		 border-width: 1px;
+   	 border-style: solid;
+		 border-radius: 10px;
+		 padding: 5px;
+
+}
+
+div {
+		 width: 100%;
+		 text-align: center;
+		 font-size: 26px;
+		 background:#ffffff;
+}
+
+div header {
+	font-size: 15px;
+	color: #000000;
+	padding: 20px;
+}
+
+div footer {
+	font-size: 15px;
+	color: #000000;
+	padding: 20px;
+}	   
+
+#divmenu {
+	  	 background-color: #A52A2A;
+	  	 height: auto;
+	  	 color: white;
+	  	 width: 100%;
+	  	 border-color: #A52A2A;
+   		 border-style: solid;
+			 border-radius: 10px;
+	  }
+
+#logo {
+	  	 background-color: #ffffff;
+	  	 height: auto;
+	  	 color: blue;
+	  	 width: 15%;
+	  	 text-align: center;
+	  	 border-color: #ffffff;
+			 border-radius: 10px;
+	  }	  
+
+#menu {
+	  	 background-color: #A52A2A;
+	  	 color: white;
+	  	 width: 80%;
+
+	  }	  
+
+nav { 
+			position: absolute;
+	    top: 95px;
+	    right: 35%;
+}
+
+nav li {
+				 display: inline;
+				 margin: 15 15 0 15 px;
+}
+
+nav a {
+				 text-transform: uppercase;
+				 color: white;
+				 font-weight: bold;
+				 font-size: 20px;
+				 text-decoration: none;
+}				   
+
+div.info {
+  width:100%;
+  overflow:auto;
+  background:#ffffff;
+  color: black;
+
+}
+div.info div {
+  width:35%;
+  height: auto;  
+  float:left;
+  font-size: 20px;
+  color: black;
+  background:#ffffff;
+  border-color: #A52A2A;
+	border-width: 1px;
+	border-style: solid;
+	border-radius: 10px;
+	padding: 15px;
+}
+
+div p {
+				 text-align: justify;
+}
+
+#fachada {
+					background:#ffffff;
+					margin: 8% 8%;
+					width: auto;
+					border-color: #A52A2A;
+					border-width: 1px;
+					border-style: solid;
+					border-radius: 10px;
+}
+
+.imgfachada{
+	opacity: 0.5;
+	box-shadow: 10px 10px #000000;
+	border-radius: 10px;
+	transition: 350ms;
+}
+
+.imgfachada:hover{
+	opacity: 1;
+}
+
+#info-index {
+ 	list-style-type: circle;
+ 	text-align: justify;
+ }
+
+
+.mapa {
+	text-align: center;
+	padding: 3em 30px;
+}
+
+
+/* Estilos pagina Orçamentos */
+
+#form {
+	background: #ffebe6;
+	width: 40%;
+	margin: auto;
+	font-size: 22px;
+	border-color: red;
+	border-width: 2 px;
+	border-style: solid;
+	border-radius: 10px;
+	text-align: left;
+	padding: 30px;
+}
+
+form label {
+						 display: block;
+						 margin: 0 10px 10px;
+}
+
+.input-form {
+						display: block;
+						margin: 0 10px 20px;
+					  padding: 10px 20px;
+						width: 80%;
+
+}
+
+.checkbox {
+	 margin: 5px 0px 35px 0px;
+}
+
+
+/* Estilos pagina Resultados */
+
+#form-laudo {
+	background: #ffebe6;
+	width: 20%;
+	margin: auto;
+	font-size: 22px;
+	border-color: red;
+	border-width: 2 px;
+	border-style: solid;
+	border-radius: 10px;
+	text-align: left;
+	padding: 30px;
+}
+
+.form-laudo{
+						 display: block;
+						 margin: 0 45px 10px;
+}
+
+.input-form-laudo {
+						display: block;
+						margin: 0 45px 20px;
+					  padding: 10px 20px;
+						width: 60%;
+
+}
